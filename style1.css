@@ -1,0 +1,12 @@
+/* Default Styles */
+body {
+    transition: background-color 0.3s, color 0.3s;
+    background-color: white;
+    color: #333;
+}
+
+/* Dark Mode Styles */
+.dark-theme {
+    background-color: #1a1a1a;
+    color: #f4f4f4;
+}
